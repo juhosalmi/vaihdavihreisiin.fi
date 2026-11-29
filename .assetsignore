@@ -1,0 +1,9 @@
+# assets.directory is "." — keep repo internals off the public site
+.git
+.gitignore
+.assetsignore
+.claude
+.wrangler
+node_modules
+wrangler.jsonc
+README.md
